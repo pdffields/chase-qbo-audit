@@ -1,0 +1,29 @@
+{
+  "name": "chase-qbo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to validate Chase QuickBooks .qbo Web Connect files for INTU.BID 10898, OL-222/OL-332 compliance, duplicate FITIDs, unescaped XML entities, and BigInt cent balance accuracy.",
+  "bin": {
+    "chase-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "chase",
+    "quickbooks",
+    "qbo",
+    "ofx",
+    "bookkeeping",
+    "accounting",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/chase-statement-to-qbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/chase-qbo-audit.git"
+  }
+}
